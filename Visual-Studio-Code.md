@@ -6,14 +6,15 @@ Code > edition > Parameter
 ```json
 {
     "workbench.iconTheme": "vscode-icons",
+    "workbench.colorTheme": "Default High Contrast",
     "editor.renderControlCharacters": true,
     "editor.renderIndentGuides": true,
+    "editor.tabSize": 2,
     "editor.rulers": [
         80
     ],
-    "workbench.colorTheme": "Default High Contrast",
-    "git.confirmSync": false,
-    "editor.tabSize": 2
+    "git.confirmSync": true,
+    "docker.enableLinting": true
 }
 ```
 ## Extention
